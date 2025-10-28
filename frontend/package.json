@@ -1,5 +1,5 @@
 {
-  "name": "intro-cedt-frontend",
+  "name": "cee-frontend",
   "version": "0.0.0",
   "private": true,
   "main": "server.js",
@@ -8,9 +8,9 @@
     "start": "node --watch server.js"
   },
   "dependencies": {
-    "express": "^4.18.2"
+    "express": "^5.1.0"
   },
   "devDependencies": {
-    "@types/express": "^4.17.17"
+    "@types/express": "^5.0.5"
   }
 }
