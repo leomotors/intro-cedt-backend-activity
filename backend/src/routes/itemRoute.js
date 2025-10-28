@@ -6,7 +6,7 @@ const router = express.Router();
 
 router.get("/", itemController.getItems);
 router.post("/", itemController.createItem);
-router.put("/:id", itemController.editItem);
 router.delete("/:id", itemController.deleteItem);
+// TODO3: add a router for the filter function
 
 export default router;
